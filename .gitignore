@@ -1,0 +1,6 @@
+project_venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.ipynb_checkpoints/
