@@ -1,7 +1,7 @@
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
-from models import ML_MODEL, TFIDF_VECTORIZER
+from application.model_load import ML_MODEL, TFIDF_VECTORIZER
 
 app = FastAPI(
     title="Spam Mail Detection",
