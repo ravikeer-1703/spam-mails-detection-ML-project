@@ -7,7 +7,7 @@ services:
       context: .
       dockerfile: Dockerfile.backend
 
-    container_name: spam-backend
+    container_name: spam-detection-backend
 
     ports:
       - "8000:8000"
@@ -31,15 +31,11 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.frontend
-
-    container_name: spam-frontend
-
+    container_name: spam-detection-frontend
     ports:
       - "8501:8501"
-
     environment:
       API_URL: "http://backend:8000"
-
     depends_on:
       backend:
         condition: service_healthy

@@ -17,13 +17,13 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# API_URL = "http://127.0.0.1:8000"
+API_URL = "http://127.0.0.1:8000"
 # API_URL = "http://backend:8000"
 
-from dotenv import load_dotenv
-load_dotenv()
+# from dotenv import load_dotenv
+# load_dotenv()
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
+# API_URL = (os.getenv("API_URL") or  "http://127.0.0.1:8000")
 
 
 
